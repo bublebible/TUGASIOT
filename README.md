@@ -20,5 +20,3 @@ Repository kerja untuk Tugas Mandiri Internet of Things (IFT4133) Pertemuan ke-1
 - Memilih 2 dari 4 Research Questions (RQ) yang tersedia.
 - Daftar pustaka memakai gaya IEEE.
 - PDF artikel orang lain tidak diunggah ke repository ini.
-
-Repository ini adalah ruang kerja pribadi; isi akhirnya dipindahkan ke repository organisasi sesuai ketentuan tugas.

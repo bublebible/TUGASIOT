@@ -66,11 +66,9 @@ Poin perbandingan:
 
 ## 5. Relevansi dengan Proyek IoT Penulis
 
-Satu paragraf, diisi berdasarkan proyek IoT penulis sendiri:
+Draf paragraf, sesuaikan dengan rincian proyek penulis sebelum dikumpulkan:
 
-- [isi nama dan fungsi proyek IoT penulis]
-- [isi apakah Edge AI cocok diterapkan pada proyek tersebut]
-- [isi alasan kecocokan atau ketidakcocokan berdasarkan kebutuhan latensi, privasi, memori, dan energi]
+Proyek IoT penulis adalah penyiram tanaman otomatis. Edge AI cocok diterapkan pada proyek ini karena keputusan menyiram dapat diambil langsung pada perangkat berdasarkan data sensor, misalnya kelembapan tanah, suhu, dan intensitas cahaya, tanpa menunggu pengiriman data ke cloud. Pengambilan keputusan lokal membuat sistem tetap bekerja saat koneksi internet terganggu, mengurangi latensi, dan menghemat bandwidth serta energi komunikasi. Model yang dibutuhkan relatif kecil, misalnya regresi, decision tree, atau jaringan saraf kecil untuk memprediksi kebutuhan air tanaman, sehingga model tersebut dapat dioptimalkan dengan kuantisasi atau pruning agar muat pada mikrokontroler seperti ESP32. Tantangan utamanya adalah ketepatan pembacaan sensor, ketersediaan data pelatihan yang mewakili kondisi tanaman, dan pembaruan model apabila jenis tanaman atau kondisi lingkungan berubah.
 
 ## 6. Kesimpulan
 

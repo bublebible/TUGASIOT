@@ -81,7 +81,7 @@ Teknik optimasi model berpengaruh besar terhadap kinerja TinyML. Kuantisasi dan 
 
 ## 7. AI Acknowledgement
 
-Penulis menggunakan Muse (Caleb) sebagai alat bantu untuk menyusun kata kunci pencarian, memahami istilah dan bagian artikel yang sulit, merapikan tabel ringkasan literatur, dan memperbaiki bahasa. Kandidat artikel yang ditemukan dengan bantuan AI diverifikasi DOI-nya, artikel aslinya dibaca oleh penulis, dan seluruh isi laporan diperiksa serta disesuaikan oleh penulis sebelum dikumpulkan.
+Dalam penyusunan laporan ini, penulis menggunakan teknologi Artificial Intelligence (AI), yaitu Muse (Caleb), untuk membantu menyusun kata kunci pencarian, memahami istilah dan bagian artikel yang sulit, merapikan tabel ringkasan literatur, dan memperbaiki bahasa. Seluruh artikel dan referensi telah diperiksa serta diverifikasi melalui sumber aslinya. Analisis, interpretasi hasil kajian, sintesis literatur, dan kesimpulan merupakan tanggung jawab penulis.
 
 ## Daftar Pustaka
 

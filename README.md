@@ -13,6 +13,7 @@ Repository kerja untuk Tugas Mandiri Internet of Things (IFT4133) Pertemuan ke-1
 - `AI-ACKNOWLEDGEMENT.md` — pernyataan penggunaan AI.
 - `search/search-log.md` — catatan pencarian dan seleksi artikel.
 - `literature/literature-matrix.csv` — matriks literatur untuk setiap artikel terpilih.
+- `literature/references.bib` — metadata bibliografi terverifikasi dalam format BibTeX.
 - `report/kerangka-laporan.md` — kerangka laporan.
 - `report/draf-laporan.md` — draf laporan lengkap.
 - `report/` — laporan akhir `23105702_FrienaSellisyaSaputri_MiniSLR_IoT.pdf`.

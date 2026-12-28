@@ -8,8 +8,10 @@ RQ yang dipilih: **RQ1** (penerapan TinyML/Edge AI pada satu bidang IoT, beserta
 
 | No. | Kata kunci | Database | Tanggal pencarian | Jumlah hasil awal |
 |---|---|---|---|---|
-| 1 | TinyML Edge AI IoT application on-device inference | [IEEE Xplore/ACM Digital Library/ScienceDirect/SpringerLink/Google Scholar] | [isi tanggal] | [isi jumlah] |
-| 2 | model quantization pruning microcontroller accuracy latency energy | [IEEE Xplore/ACM Digital Library/ScienceDirect/SpringerLink/Google Scholar] | [isi tanggal] | [isi jumlah] |
+| 1 | TinyML Edge AI IoT application on-device inference | Pencarian web, DOI diverifikasi dari halaman penerbit/indeks | 28 Desember 2026 | [isi jumlah hasil saat pencarian diulang di Google Scholar/IEEE Xplore] |
+| 2 | model quantization pruning microcontroller accuracy latency energy | Pencarian web, DOI diverifikasi dari halaman penerbit/indeks | 28 Desember 2026 | [isi jumlah hasil saat pencarian diulang di Google Scholar/IEEE Xplore] |
+
+Catatan: pencarian awal dilakukan dengan bantuan AI untuk menemukan kandidat artikel dan memeriksa DOI. Pencarian perlu diulang/dikonfirmasi pada database yang ditentukan tugas (IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink, atau Google Scholar), dan artikel asli wajib dibaca sebelum dipakai dalam laporan.
 
 ## Kriteria seleksi
 
@@ -20,4 +22,10 @@ RQ yang dipilih: **RQ1** (penerapan TinyML/Edge AI pada satu bidang IoT, beserta
 
 | No. | Judul artikel | Penulis/Tahun | Database | DOI/URL | RQ terkait | Keputusan | Alasan |
 |---|---|---|---|---|---|---|---|
-| 1 | [isi judul] | [isi penulis/tahun] | [isi database] | [isi DOI/URL] | [RQ1/RQ2] | [dipilih/tidak dipilih] | [isi alasan] |
+| 1 | TinyML: Enabling of Inference Deep Learning Models on Ultra-Low-Power IoT Edge Devices for AI Applications | Alajlan & Ibrahim, 2022 | Micromachines (MDPI) | https://doi.org/10.3390/mi13060851 | RQ1 | Kandidat utama | Tinjauan TinyML pada perangkat edge IoT berdaya sangat rendah; menganalisis jenis model, dataset, dan karakteristik perangkat |
+| 2 | Advancements in TinyML: Applications, Limitations, and Impact on IoT Devices | Elhanashi et al., 2024 | Electronics (MDPI) | https://doi.org/10.3390/electronics13173562 | RQ1 | Kandidat utama | Membahas penerapan, keterbatasan, dan dampak TinyML pada perangkat IoT |
+| 3 | Enabling ImageNet-Scale Deep Learning on MCUs for Accurate and Efficient Inference | Sadiq et al., 2024 | IEEE Internet of Things Journal | https://doi.org/10.1109/JIOT.2023.3331654 | RQ1, RQ2 | Kandidat utama | Penerapan model deep learning efisien pada mikrokontroler dengan perhatian pada akurasi dan latensi inferensi |
+| 4 | Optimized Binary Neural Networks for Road Anomaly Detection: A TinyML Approach on Edge Devices | Khatoon et al., 2024 | Computers, Materials & Continua | https://doi.org/10.32604/cmc.2024.051147 | RQ2 | Kandidat utama | Kuantisasi dan pruning pada Binary Neural Network untuk deteksi anomali jalan di perangkat edge |
+| 5 | Edge Intelligence in Urban Landscapes: Reviewing TinyML Applications for Connected and Sustainable Smart Cities | Trigkas et al., 2025 | Electronics (MDPI) | https://doi.org/10.3390/electronics14142890 | RQ1 | Cadangan | Tinjauan penerapan TinyML pada smart city; dipakai bila salah satu kandidat utama tidak sesuai setelah dibaca |
+
+Keputusan akhir setiap artikel ditentukan setelah artikel asli dibaca dan diperiksa kesesuaiannya dengan RQ.

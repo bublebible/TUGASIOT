@@ -10,24 +10,17 @@ Batas: Rabu, 30 Desember 2026, pukul 23.59 WIB.
 
 ### Dua Research Questions (RQ) pilihan
 
-Pilihan RQ yang tersedia:
-
 - **RQ1:** Bagaimana TinyML/Edge AI diterapkan pada satu bidang IoT, dan apa model serta perangkat yang digunakan?
 - **RQ2:** Bagaimana teknik optimasi model (kuantisasi, pruning, distilasi) memengaruhi akurasi, memori, latensi, dan energi?
-- **RQ3:** Apa kelebihan dan kekurangan inferensi di perangkat edge dibandingkan di cloud?
-- **RQ4:** Apa tantangan keamanan, privasi, dan pembaruan model pada perangkat Edge AI?
-
-- **RQ pilihan 1:** [isi pilihan]
-- **RQ pilihan 2:** [isi pilihan]
 
 ### Alasan memilih kedua RQ tersebut
 
-[isi alasan]
+RQ1 dipilih karena pertanyaan ini menunjukkan penerapan nyata TinyML dan Edge AI pada bidang IoT, termasuk model dan perangkat yang digunakan dalam penelitian. RQ2 dipilih karena model yang berjalan di perangkat IoT harus disesuaikan dengan keterbatasan memori, daya komputasi, dan energi, sehingga teknik optimasi seperti kuantisasi, pruning, dan distilasi perlu dinilai pengaruhnya terhadap akurasi, memori, latensi, dan energi. Kedua RQ ini saling berkaitan: RQ1 membahas penerapan dan perangkatnya, sedangkan RQ2 membahas cara model dioptimalkan agar dapat berjalan pada perangkat tersebut.
 
 ### Dua kata kunci pencarian
 
-1. [isi kata kunci 1]
-2. [isi kata kunci 2]
+1. TinyML Edge AI IoT application on-device inference
+2. model quantization pruning microcontroller accuracy latency energy
 
 ## Pertemuan ke-14 (P14)
 
